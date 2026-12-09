@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible bug in seenboard-plugins
+title: "[bug]: "
+labels:
+  - bug
+body:
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin and version
+      placeholder: e.g. github v0.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands, flags, or configuration that trigger the issue
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true
